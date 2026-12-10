@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T15:03:03.035551+00:00",
+  "updated_at": "2026-12-10T05:46:40.669165+00:00",
   "items": [
     {
       "name": "GOLD",
       "symbol": "GC=F",
       "displaySymbol": "GOLD",
       "currency": "USD",
-      "price": 3821.2,
-      "changePercent": 1.0017709407131243,
+      "price": 3810.5,
+      "changePercent": 0.6790319171422484,
       "source": "Yahoo"
     },
     {
@@ -15,8 +15,8 @@
       "symbol": "SI=F",
       "displaySymbol": "SILVER",
       "currency": "USD",
-      "price": 46.245,
-      "changePercent": 1.230216929711266,
+      "price": 45.705,
+      "changePercent": 2.3995160639870905,
       "source": "Yahoo"
     },
     {
@@ -24,8 +24,8 @@
       "symbol": "HG=F",
       "displaySymbol": "COPPER",
       "currency": "USD",
-      "price": 5.673,
-      "changePercent": 1.7031193976335557,
+      "price": 5.6245,
+      "changePercent": 2.8432985920643623,
       "source": "Yahoo"
     },
     {
@@ -87,8 +87,8 @@
       "symbol": "ATY.V",
       "displaySymbol": "TSXV: ATY",
       "currency": "CAD",
-      "price": 0.18,
-      "changePercent": -5.263157894736847,
+      "price": 0.2,
+      "changePercent": 5.263157894736847,
       "source": "Yahoo"
     },
     {
@@ -96,8 +96,8 @@
       "symbol": "CNL",
       "displaySymbol": "NYSE: CNL",
       "currency": "USD",
-      "price": 10.62,
-      "changePercent": 1.1428571428571355,
+      "price": 10.65,
+      "changePercent": 1.428571428571432,
       "source": "Yahoo"
     },
     {
@@ -123,8 +123,8 @@
       "symbol": "QIM.CN",
       "displaySymbol": "CSE: QIM",
       "currency": "CAD",
-      "price": 0.145,
-      "changePercent": -19.444444444444446,
+      "price": 0.155,
+      "changePercent": -13.888888888888888,
       "source": "Yahoo"
     },
     {
@@ -132,8 +132,8 @@
       "symbol": "TIGR.V",
       "displaySymbol": "TSXV: TIGR",
       "currency": "CAD",
-      "price": 0.5,
-      "changePercent": -1.960784313725492,
+      "price": 0.525,
+      "changePercent": 2.9411764705882377,
       "source": "Yahoo"
     },
     {
@@ -141,8 +141,8 @@
       "symbol": "RYR.V",
       "displaySymbol": "TSXV: RYR",
       "currency": "CAD",
-      "price": 0.17,
-      "changePercent": 3.030303030303033,
+      "price": 0.175,
+      "changePercent": 6.060606060606049,
       "source": "Yahoo"
     },
     {
@@ -150,8 +150,8 @@
       "symbol": "ANDC.V",
       "displaySymbol": "TSXV: ANDC",
       "currency": "CAD",
-      "price": 0.83,
-      "changePercent": -6.741573033707871,
+      "price": 0.86,
+      "changePercent": -3.3707865168539355,
       "source": "Yahoo"
     },
     {
@@ -159,8 +159,8 @@
       "symbol": "CGNT.V",
       "displaySymbol": "TSXV: CGNT",
       "currency": "CAD",
-      "price": 0.645,
-      "changePercent": -3.7313432835820928,
+      "price": 0.7,
+      "changePercent": 4.477611940298495,
       "source": "Yahoo"
     },
     {
@@ -177,8 +177,8 @@
       "symbol": "MSA.TO",
       "displaySymbol": "TSX: MSA",
       "currency": "CAD",
-      "price": 7.58,
-      "changePercent": 1.6085790884718514,
+      "price": 7.79,
+      "changePercent": 4.423592493297588,
       "source": "Yahoo"
     },
     {
@@ -186,8 +186,8 @@
       "symbol": "ARIS.TO",
       "displaySymbol": "TSX: ARIS",
       "currency": "CAD",
-      "price": 21.07,
-      "changePercent": 4.617676266137039,
+      "price": 21.41,
+      "changePercent": 6.305858987090366,
       "source": "Yahoo"
     },
     {
@@ -195,8 +195,8 @@
       "symbol": "SOMA.V",
       "displaySymbol": "TSXV: SOMA",
       "currency": "CAD",
-      "price": 0.36,
-      "changePercent": 5.8823529411764595,
+      "price": 0.355,
+      "changePercent": 4.41176470588234,
       "source": "Yahoo"
     },
     {
@@ -204,8 +204,8 @@
       "symbol": "AU",
       "displaySymbol": "NYSE: AU",
       "currency": "USD",
-      "price": 82.865,
-      "changePercent": 4.653953018438984,
+      "price": 83.9,
+      "changePercent": 5.961101288204089,
       "source": "Yahoo"
     },
     {
@@ -213,8 +213,8 @@
       "symbol": "GLNCY",
       "displaySymbol": "OTC: GLNCY",
       "currency": "USD",
-      "price": 12.72,
-      "changePercent": 0.6329113924050638,
+      "price": 12.7,
+      "changePercent": 0.47468354430378734,
       "source": "Yahoo"
     },
     {
@@ -222,8 +222,8 @@
       "symbol": "2899.HK",
       "displaySymbol": "HKEX: 2899",
       "currency": "HKD",
-      "price": 25.36,
-      "changePercent": 1.358912869704236,
+      "price": 25.78,
+      "changePercent": 1.8167456556082182,
       "source": "Yahoo"
     },
     {
@@ -231,8 +231,8 @@
       "symbol": "S32.AX",
       "displaySymbol": "ASX: S32",
       "currency": "AUD",
-      "price": 4.54,
-      "changePercent": 1.793721973094172,
+      "price": 4.63,
+      "changePercent": 2.207505518763789,
       "source": "Yahoo"
     },
     {
@@ -240,8 +240,8 @@
       "symbol": "DMET.NE",
       "displaySymbol": "Cboe CA: DMET",
       "currency": "CAD",
-      "price": 0.345,
-      "changePercent": -13.750000000000012,
+      "price": 0.355,
+      "changePercent": -11.25000000000001,
       "source": "Yahoo"
     }
   ]
