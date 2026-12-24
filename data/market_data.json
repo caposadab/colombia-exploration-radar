@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:53:13.991662+00:00",
+  "updated_at": "2026-12-24T23:33:06.637501+00:00",
   "items": [
     {
       "name": "GOLD",
@@ -213,8 +213,8 @@
       "symbol": "GLNCY",
       "displaySymbol": "OTC: GLNCY",
       "currency": "USD",
-      "price": 12.33,
-      "changePercent": 4.138513513513516,
+      "price": 12.41,
+      "changePercent": 4.814189189189191,
       "source": "Yahoo"
     },
     {
