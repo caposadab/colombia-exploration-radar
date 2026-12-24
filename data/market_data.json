@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23T23:10:21.583720+00:00",
+  "updated_at": "2026-12-24T03:24:55.314850+00:00",
   "items": [
     {
       "name": "GOLD",
       "symbol": "GC=F",
       "displaySymbol": "GOLD",
       "currency": "USD",
-      "price": 3639.9,
-      "changePercent": -1.0331982925038745,
+      "price": 3643.8,
+      "changePercent": -0.9271595203784743,
       "source": "Yahoo"
     },
     {
@@ -15,8 +15,8 @@
       "symbol": "SI=F",
       "displaySymbol": "SILVER",
       "currency": "USD",
-      "price": 42.25,
-      "changePercent": -1.1603424881860342,
+      "price": 42.4,
+      "changePercent": -0.8094324615168756,
       "source": "Yahoo"
     },
     {
@@ -24,8 +24,8 @@
       "symbol": "HG=F",
       "displaySymbol": "COPPER",
       "currency": "USD",
-      "price": 5.4975,
-      "changePercent": 2.127066691435995,
+      "price": 5.5045,
+      "changePercent": 2.257105703139516,
       "source": "Yahoo"
     },
     {
@@ -222,8 +222,8 @@
       "symbol": "2899.HK",
       "displaySymbol": "HKEX: 2899",
       "currency": "HKD",
-      "price": 24.9,
-      "changePercent": 1.7156862745097965,
+      "price": 24.84,
+      "changePercent": 0.0,
       "source": "Yahoo"
     },
     {
@@ -231,8 +231,8 @@
       "symbol": "S32.AX",
       "displaySymbol": "ASX: S32",
       "currency": "AUD",
-      "price": 4.68,
-      "changePercent": 2.631578947368424,
+      "price": 4.69,
+      "changePercent": 2.8508771929824737,
       "source": "Yahoo"
     },
     {
