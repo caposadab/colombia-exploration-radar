@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T05:56:31.873275+00:00",
+  "updated_at": "2026-12-27T13:32:08.160769+00:00",
   "items": [
     {
       "name": "GOLD",
       "symbol": "GC=F",
       "displaySymbol": "GOLD",
       "currency": "USD",
-      "price": 3646.7,
-      "changePercent": 0.29703787232871437,
+      "price": 3651.5,
+      "changePercent": 0.429054704474818,
       "source": "Yahoo"
     },
     {
@@ -15,8 +15,8 @@
       "symbol": "SI=F",
       "displaySymbol": "SILVER",
       "currency": "USD",
-      "price": 42.753,
-      "changePercent": 1.9749552772808658,
+      "price": 42.81,
+      "changePercent": 2.1109123434704955,
       "source": "Yahoo"
     },
     {
@@ -24,8 +24,8 @@
       "symbol": "HG=F",
       "displaySymbol": "COPPER",
       "currency": "USD",
-      "price": 5.5135,
-      "changePercent": 1.800221565731153,
+      "price": 5.5125,
+      "changePercent": 1.7817577548005872,
       "source": "Yahoo"
     },
     {
