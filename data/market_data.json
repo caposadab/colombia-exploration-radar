@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28T11:47:02.377869+00:00",
+  "updated_at": "2026-12-28T22:37:41.997260+00:00",
   "items": [
     {
       "name": "GOLD",
       "symbol": "GC=F",
       "displaySymbol": "GOLD",
       "currency": "USD",
-      "price": 3612.3,
-      "changePercent": 0.13860782302553154,
+      "price": 3607.0,
+      "changePercent": -0.008316469381536936,
       "source": "Yahoo"
     },
     {
@@ -15,8 +15,8 @@
       "symbol": "SI=F",
       "displaySymbol": "SILVER",
       "currency": "USD",
-      "price": 41.995,
-      "changePercent": 2.4843204724601624,
+      "price": 42.1,
+      "changePercent": 2.7405617785587153,
       "source": "Yahoo"
     },
     {
@@ -24,8 +24,8 @@
       "symbol": "HG=F",
       "displaySymbol": "COPPER",
       "currency": "USD",
-      "price": 5.4835,
-      "changePercent": 1.7630138257400139,
+      "price": 5.477,
+      "changePercent": 1.6423865639788569,
       "source": "Yahoo"
     },
     {
@@ -96,8 +96,8 @@
       "symbol": "CNL",
       "displaySymbol": "NYSE: CNL",
       "currency": "USD",
-      "price": 9.58,
-      "changePercent": -2.5432349949135302,
+      "price": 9.71,
+      "changePercent": 0.5175983436853075,
       "source": "Yahoo"
     },
     {
@@ -204,8 +204,8 @@
       "symbol": "AU",
       "displaySymbol": "NYSE: AU",
       "currency": "USD",
-      "price": 76.19,
-      "changePercent": 0.32920726889649726,
+      "price": 75.39,
+      "changePercent": 0.8022462896109028,
       "source": "Yahoo"
     },
     {
@@ -214,7 +214,7 @@
       "displaySymbol": "OTC: GLNCY",
       "currency": "USD",
       "price": 12.33,
-      "changePercent": 4.138513513513516,
+      "changePercent": 3.093645484949826,
       "source": "Yahoo"
     },
     {
